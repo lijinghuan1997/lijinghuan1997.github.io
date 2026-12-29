@@ -42,6 +42,13 @@ Research experience
   * 2026.1-Now: Understand the reconnecting heliospheric current sheet
   * Supervisor: Prof. Yuri V. Khotyaintsev
   
+Awards
+======
+* Cai Shidong Plasma Physics Award (Excellent PhD Thesis), Zhou Peiyuan Foundation, China, 2025
+  * Awarded for an outstanding PhD thesis in plasma physics.
+* [Kunioki Mima U30 Doctoral Scientist/Student Award](https://www.aappsdpp.org/AAPPSDPPF/U30awardtable.html), Division of Plasma Physics, Association of Asia Pacific Physical Societies (AAPPS-DPP), 2025
+  * Awarded in the space plasma field "for contributions to advancing our understanding of nonlinear wave-particle interactions through spacecraft observations".
+
 Skills
 ======
 * Languages
