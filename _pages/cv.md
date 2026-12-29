@@ -56,9 +56,15 @@ Skills
 
 Publications
 ======
-  <ul>{% for post in site. publications reversed %}
+  <ul>{% for post in site.publications reversed %}{% unless post.coauthored %}
     {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+  {% endunless %}{% endfor %}</ul>
+
+Co-authored papers
+======
+  <ul>{% for post in site.publications reversed %}{% if post.coauthored %}
+    {% include archive-single-cv.html %}
+  {% endif %}{% endfor %}</ul>
   
 Talks
 ======

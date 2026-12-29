@@ -12,5 +12,11 @@ author_profile: true
 {% include base_path %}
 
 {% for post in site.publications reversed %}
-  {% include archive-single.html %}
+  {% unless post.coauthored %}{% include archive-single.html %}{% endunless %}
+{% endfor %}
+
+<h2>Co-authored papers</h2>
+
+{% for post in site.publications reversed %}
+  {% if post.coauthored %}{% include archive-single.html %}{% endif %}
 {% endfor %}
